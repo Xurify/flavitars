@@ -64,8 +64,24 @@ const sunglasses: PartComponent = ({ headId }) => (
 
 const monocle: PartComponent = () => (
   <g>
-    <circle cx="70" cy="45" r="12" fill="none" stroke="currentColor" strokeWidth="2" />
-    <path d="M82 45 L 95 63" stroke="currentColor" strokeWidth="1.5" strokeDasharray="3 3" />
+    <circle cx="65" cy="45" r="11" fill="white" fillOpacity="0.1" stroke="currentColor" strokeWidth="2" />
+    <path
+      d="M 59 38.5 A 8.2 8.2 0 0 1 65 36.8"
+      fill="none"
+      stroke="white"
+      opacity="0.45"
+      strokeWidth="1.5"
+      strokeLinecap="round"
+    />
+    <circle cx="76.2" cy="46.5" r="1.4" fill="currentColor" />
+    <path
+      d="M 76.5 48 C 78.5 60, 77 76, 71 98"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.6"
+      strokeLinecap="round"
+      strokeDasharray="0.1 3.4"
+    />
   </g>
 );
 
